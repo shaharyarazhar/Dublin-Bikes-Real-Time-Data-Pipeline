@@ -1,0 +1,12 @@
+Column,Description,Data Type
+station_number,Unique station identification number,INTEGER
+station_name,Name of the bike station,TEXT
+address,Station street address,TEXT
+available_bikes,Number of available bicycles,INTEGER
+available_bike_stands,Number of available docking spaces,INTEGER
+total_capacity,Total station capacity,INTEGER
+availability_rate,Percentage of available bicycles,REAL
+latitude,Station latitude,REAL
+longitude,Station longitude,REAL
+station_status,Current station operational status,TEXT
+collected_at,Date and time of data collection,TEXT
