@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/github_project/Dublin-Bikes-Real-Time-Data-Pipeline
+plugins: anyio-4.16.0, platformdirs-4.14.9, langsmith-0.16.6, typeguard-4.6.1
+collecting ... collected 8 items
+
+tests/test_api_integration.py::test_api_response_to_database PASSED      [ 12%]
+tests/test_data_processing.py::test_duplicate_removal PASSED             [ 25%]
+tests/test_data_processing.py::test_invalid_capacity_removal PASSED      [ 37%]
+tests/test_data_processing.py::test_availability_calculation PASSED      [ 50%]
+tests/test_data_processing.py::test_low_availability PASSED              [ 62%]
+tests/test_data_processing.py::test_medium_availability PASSED           [ 75%]
+tests/test_data_processing.py::test_high_availability PASSED             [ 87%]
+tests/test_database.py::test_database_insert_and_retrieve PASSED         [100%]
+
+============================== 8 passed in 0.72s ===============================

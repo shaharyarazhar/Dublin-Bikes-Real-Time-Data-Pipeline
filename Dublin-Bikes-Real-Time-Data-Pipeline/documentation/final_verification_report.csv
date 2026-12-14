@@ -1,0 +1,15 @@
+File,Status
+README.md,FOUND
+requirements.txt,FOUND
+notebooks/Dublin_Bikes_Real_Time_Data_Pipeline.ipynb,MISSING
+src/data_processing.py,FOUND
+src/database.py,FOUND
+tests/test_data_processing.py,FOUND
+tests/test_database.py,FOUND
+tests/test_api_integration.py,FOUND
+database/dublin_bikes.db,FOUND
+documentation/data_analysis_report.md,FOUND
+documentation/testing_results.txt,FOUND
+data/processed/time_summary.csv,FOUND
+data/processed/station_summary.csv,FOUND
+data/processed/bikes_availability.png,FOUND
